@@ -738,7 +738,7 @@ main figcaption,.concept-label,.gallery-note,.helper,.form-disclosure,.partner-h
 .process-service .service-details-inner{min-height:0;overflow:hidden;opacity:0;transform:translateY(12px);transition:opacity .65s ease,transform .85s cubic-bezier(.22,.61,.36,1)}
 .process-service .service-details-inner>p{padding-top:22px;font-size:14px;line-height:1.75;margin:0;max-width:43ch}
 .process-service .service-details-inner>.button{display:inline-flex;min-height:50px;padding:14px 22px;gap:30px;margin-top:24px;margin-bottom:2px;background:#f4f4f1;border:1px solid #f4f4f1;color:#020d3a;transition:background-color .55s ease-in-out,border-color .55s ease-in-out,color .55s ease-in-out}
-.process-service .service-details-inner>.button:is(:hover,:focus-visible){background:#041762;border-color:#041762;color:#fff}
+.process-service .service-details-inner>.button:is(:hover,:focus-visible){background:#4e70e9;border-color:#4e70e9;color:#fff}
 .process-service:hover .service-scene-details,.process-service:focus-within .service-scene-details{grid-template-rows:1fr}
 .process-service:hover .service-details-inner,.process-service:focus-within .service-details-inner{opacity:1;transform:translateY(0)}
 @media(hover:none),(max-width:767px){.process-service .service-scene-details{grid-template-rows:1fr}.process-service .service-details-inner{opacity:1;transform:none}}
@@ -1386,3 +1386,25 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 
 /* Give project detail CTAs breathing room after the supporting copy. */
 .concept-case .story-columns>div>.button{margin-top:28px}
+
+/* Client content v1.4: fit the supplied wording without truncation. */
+.pathway-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.pathway-tab-name{font-size:clamp(25px,2.5vw,42px)}.pathway-tab-caption{line-height:1.7}.pathway-card-intro{max-width:780px;margin:0 0 30px;line-height:1.9}.experience-number.founder-label{font-family:Lora,serif;font-size:clamp(32px,3vw,48px);line-height:1.2}.hero h1{max-width:1050px;margin-inline:auto}.hero-aside>p{max-width:740px;margin-inline:auto}.manifesto>p{max-width:800px}.people-title h2{max-width:900px}.slide-caption>div{max-width:650px}.slide-caption>div>p{line-height:1.7}
+@media(max-width:767px){.pathway-tabs{grid-template-columns:1fr}.pathway-tabs [role=tab]{min-height:180px}.pathway-tab-name{font-size:32px}.hero h1{font-size:clamp(34px,9vw,48px)}.hero .hero-aside>p{font-size:13px;line-height:1.7}.hero-content{padding-bottom:80px}.experience-number.founder-label{font-size:36px}}
+
+#panel-business .service-step-list{grid-template-columns:repeat(6,minmax(0,1fr))}.service-section-grid:empty{display:none}@media(max-width:1023px){#panel-business .service-step-list{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:767px){#panel-business .service-step-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+@media(max-width:767px){.hero .hero-location{left:20px;right:76px;bottom:45px;text-align:left;max-width:none}.hero .hero-note{left:20px;right:76px;bottom:22px;text-align:left;max-width:none;font-size:9px}}
+
+/* Short display copy preserves the client source wording in homepage-content.json. */
+.hero h1,.manifesto h2,.process-heading-row h2,.people-title h2,.partner-marquee-heading h2,.journal-home>h2,.expertise-intro h2,.invitation h2{ text-wrap:balance }
+.pathway-tab-name{min-height:2.35em;line-height:1.12;text-wrap:balance}.pathway-tab-caption{max-width:32ch}.pathway-card-intro{max-width:65ch}.people-title>p{max-width:65ch}.journal-home>h2{max-width:780px}.service-scene h3{ text-wrap:balance }
+@media(max-width:767px){.pathway-tab-name{min-height:0}.pathway-tabs [role=tab]{min-height:180px}.pathway-card-intro{margin-bottom:22px}.hero .hero-aside>p{max-width:34ch}}
+
+.pathway-tabs .pathway-tab-caption{margin-top:auto;padding-top:20px}.pathway-tabs .pathway-tab-name{margin-bottom:0}@media(max-width:767px){.pathway-tabs .pathway-tab-caption{margin-top:16px;padding-top:0}}
+
+.manifesto .inline-heading-phrase{white-space:nowrap}.manifesto .inline-image img{width:100%;height:100%;object-fit:cover}
+
+/* Address, telephone and email stay together; Connect contains social links. */
+.footer-contact-details{display:grid;gap:10px;margin-top:20px}.footer-contact-details>a{margin:0;justify-self:start;max-width:100%;overflow-wrap:anywhere}
+.footer-top>.footer-connect{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;grid-auto-flow:row}
+.footer-top>.footer-connect>a:nth-of-type(n){grid-column:auto;grid-row:auto}
