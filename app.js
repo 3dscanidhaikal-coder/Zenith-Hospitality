@@ -263,7 +263,7 @@
   document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
   document.querySelectorAll('.project-card').forEach(card=>{card.hidden=category!=='All'&&card.dataset.category!==category;if(!card.hidden){count++;card.classList.add('is-visible');}});
   document.querySelector('.portfolio-grid').classList.toggle('is-filtered',category!=='All');
-  document.querySelector('.filter-status').textContent=`Showing ${count} ${category==='All'?'':category.toLowerCase()+' '}concept${count===1?'':'s'}`;
+  document.querySelector('.filter-status').textContent=`Showing ${count} ${category==='All'?'':category.toLowerCase()+' '}project${count===1?'':'s'}`;
   document.querySelector('.portfolio-empty').hidden=count!==0;
  }));
  const form=document.querySelector('#enquiry-form');

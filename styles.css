@@ -1652,3 +1652,10 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 
 /* Keep the selected service colour consistent with the current soft-blue palette. */
 .service-step[aria-pressed=true] .service-step-circle{background:#4e70e9;border-color:#4e70e9;box-shadow:0 0 0 5px var(--bg),0 0 0 6px #4e70e9}.service-connector-progress{stroke:#4e70e9}
+/* Client project content: readable service categories and consistent return navigation. */
+.project-service-tags{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:24px 0 0}
+.project-service-tags li{border:1px solid var(--line);padding:12px 18px;font-size:13px;line-height:1.6;color:var(--navy,#020d3a)}
+.project-services-label{font-family:var(--sans);font-size:16px;margin-top:36px}
+.project-case-return{margin-top:44px}
+.portfolio .filters{flex-wrap:wrap}
+@media(max-width:767px){.project-service-tags{gap:8px}.project-service-tags li{padding:10px 14px;font-size:12px}}

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "resort",
+    "title": "Solvyn City",
+    "category": "Mixed-use",
+    "image": "solvyn/about.jpg",
+    "description": "An integrated hospitality and lifestyle development in Pandawa, Bali, planned around private villas, apartments, dining, surf, events and wellness. The phased concept brings accommodation and lifestyle experiences together in one destination.",
+    "services": [
+      "Strategic & Owner Advisory",
+      "Concept & Product DNA",
+      "Architectural & Operational Guidance",
+      "Pre-opening & Operational Management"
+    ],
+    "contribution": "Prepared an integrated Product DNA working draft covering positioning, guest journeys, facility requirements, operating model, commercial logic and phased development. Zenith’s scope also includes pre-opening and operational management; delivery stage to confirm."
+  },
+  {
+    "id": "dining",
+    "title": "NAI Nusa Dua",
+    "category": "Wellness",
+    "image": "Pictures/8.jpg",
+    "description": "A planned preventive medical wellness resort in Nusa Dua, Bali, bringing hospitality, preventive health, longevity, wellness programmes, recovery and long-term residential living together in an integrated guest experience.",
+    "services": [
+      "Strategic & Owner Advisory",
+      "Concept & Product DNA",
+      "Guest Experience & Service"
+    ],
+    "contribution": "Developed the hospitality strategy, product architecture, operating model and guest journey framework for the planned preventive medical wellness resort."
+  },
+  {
+    "id": "wellness",
+    "title": "AYA Wellness Club",
+    "category": "Wellness",
+    "image": "Pictures/46.jpg",
+    "description": "A membership-led wellness club in Tumbak Bayuh, Bali, designed around regular wellness practice, recovery, nourishing food and a sense of community. Its planned café serves both club members and the wider neighbourhood.",
+    "services": [
+      "Concept & Product DNA",
+      "Business Planning & Feasibility",
+      "Guest Experience & Service",
+      "Commercial Performance Advisory",
+      "People, Standards & Systems"
+    ],
+    "contribution": "Prepared membership, pricing and growth strategies, café concept and guest service plans, staffing and operating budgets, and opening plans."
+  },
+  {
+    "id": "helara",
+    "title": "HELARA",
+    "category": "Hospitality brands",
+    "image": "Pictures/72.jpg",
+    "description": "A proposed multi-brand hospitality platform encompassing seven distinct hotel, resort and residential brands, from ultra-luxury nature retreats to premium full-service hospitality, value-focused accommodation and extended-stay residences.",
+    "services": [
+      "Strategic & Owner Advisory",
+      "Concept & Product DNA"
+    ],
+    "contribution": "Developed the brand architecture, positioning, guest propositions and product standards; completed destination and site-fit research; prepared the Kodi Product DNA development framework. Client permission required before publication."
+  },
+  {
+    "id": "vibe-nusa-dua",
+    "title": "VIBE Hotel Nusa Dua",
+    "category": "Hotels",
+    "image": "Pictures/62.jpg",
+    "description": "A 31-room business boutique hotel in Nusa Dua, Bali, near the ITDC business and convention district, with modern accommodation and an on-site cafe. Opened in 2026 and currently operational.",
+    "services": [
+      "Pre-opening & Operational Management"
+    ],
+    "contribution": "Led the complete hotel pre-opening programme, from operational preparation and readiness through launch. Zenith now manages the hotel, overseeing daily operations and guest service delivery."
+  },
+  {
+    "id": "habbi-melasti",
+    "title": "HABBI Melasti Residence",
+    "category": "Residences",
+    "image": "Pictures/55.jpg",
+    "description": "A 112-unit, family-friendly, halal-conscious serviced apartment-hotel development near Melasti Beach in Ungasan, Bali. The concept combines furnished residences for families and long-stay guests with leisure, wellness and family-oriented facilities, with an emphasis on privacy and guest comfort.",
+    "services": [
+      "Business Planning & Feasibility",
+      "Architectural & Operational Guidance",
+      "MEP & Technical Coordination",
+      "Guest Experience & Service",
+      "People, Standards & Systems"
+    ],
+    "contribution": "Delivered operator-led design review, back-of-house and service-flow planning, kitchen zoning, courtyard and pool planning, MEP requirements, guest experience guidance and SOP frameworks. Developed the leasing financial model to support commercial and operational planning."
+  },
+  {
+    "id": "umalas-signature",
+    "title": "The Umalas Signature",
+    "category": "Residences",
+    "image": "Pictures/59.jpg",
+    "description": "A serviced aparthotel and apartment development in Umalas, Bali, offering furnished one-bedroom suites and two-bedroom residences for short- and long-term stays. A rooftop clubhouse brings together a swimming pool, fitness, coworking and meeting facilities.",
+    "services": [
+      "Pre-opening & Operational Management"
+    ],
+    "contribution": "Delivered the complete pre-opening programme, covering all aspects of hotel operational preparation and opening readiness."
+  },
+  {
+    "id": "magnum-sanur",
+    "title": "Magnum Resort Sanur",
+    "category": "Resorts",
+    "image": "Pictures/64.jpg",
+    "description": "A luxury beachfront apartment and resort development in Sanur, Bali, combining residential accommodation with a planned resort experience, including pools, beachfront leisure, dining, wellness, fitness and coworking facilities.",
+    "services": [
+      "Concept & Product DNA",
+      "Business Planning & Feasibility",
+      "Architectural & Operational Guidance"
+    ],
+    "contribution": "Contributed to hotel design, zoning and product development alongside the architects and designers. Worked on the business and financial model to align the hotel concept with its commercial and operational requirements."
+  },
+  {
+    "id": "magnum-berawa",
+    "title": "Magnum Residence Berawa",
+    "category": "Residences",
+    "image": "Pictures/75.jpg",
+    "description": "A premium apartment and hospitality development near the beach in Berawa, Bali, featuring furnished one- and two-bedroom residences. The planned concept includes a long rooftop pool, dining, coworking, spa and fitness facilities.",
+    "services": [
+      "Concept & Product DNA",
+      "Business Planning & Feasibility",
+      "Architectural & Operational Guidance"
+    ],
+    "contribution": "Contributed to hotel design, zoning and product development alongside the architectural team and designers. Worked on the business and financial model to align the hospitality concept with commercial and operational requirements."
+  },
+  {
+    "id": "amara-umalas",
+    "title": "Amara Villas Umalas",
+    "category": "Villas",
+    "image": "Pictures/87.jpg",
+    "description": "A luxury villa development in Umalas, Bali, comprising 10 villas.",
+    "services": [
+      "Architectural & Operational Guidance"
+    ],
+    "contribution": "Provided architectural and operational guidance for the villa development."
+  },
+  {
+    "id": "dharma-umalas",
+    "title": "Dharma Village Umalas",
+    "category": "Villas",
+    "image": "Pictures/57.jpg",
+    "description": "A luxury villa development in Umalas, Bali, comprising 10 villas.",
+    "services": [
+      "Architectural & Operational Guidance"
+    ],
+    "contribution": "Monitored construction progress and worked closely with the architectural and design teams throughout the development process."
+  }
+]
