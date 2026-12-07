@@ -1,6 +1,60 @@
 const fs = require('fs');
 const path = require('path');
 const root = __dirname;
+const photoSelections = {
+  "hero-alpine-suite.png": [
+    "Pictures/75.jpg",
+    "Infinity pool and contemporary hospitality architecture at sunset"
+  ],
+  "zenith-original-hero-2.jpg": [
+    "Pictures/68.jpg",
+    "Mountain retreat with a reflecting pool and timber architecture"
+  ],
+  "resort.jpg": [
+    "Pictures/36.jpg",
+    "Open-air tropical hospitality lounge surrounded by greenery"
+  ],
+  "wellness.jpg": [
+    "Pictures/8.jpg",
+    "Quiet tropical courtyard and reflecting pool"
+  ],
+  "dining.jpg": [
+    "Pictures/42.jpg",
+    "Outdoor dining terrace beside arched architecture"
+  ],
+  "hero-resort.webp": [
+    "Pictures/57.jpg",
+    "Tropical villa entrance surrounded by palms"
+  ],
+  "zenith-advisory.jpg": [
+    "Pictures/2.jpg",
+    "Hospitality advisers reviewing plans together"
+  ],
+  "zenith-commercial.jpg": [
+    "Pictures/58.jpg",
+    "Hospitality team reviewing business information"
+  ],
+  "zenith-operations.jpg": [
+    "Pictures/18.jpg",
+    "Hotel operations team reviewing service on site"
+  ],
+  "zenith-preopening.jpg": [
+    "Pictures/56.jpg",
+    "Hospitality team coordinating opening preparations"
+  ],
+  "zenith-vision.jpg": [
+    "Pictures/22.jpg",
+    "Development team reviewing a construction site"
+  ],
+  "careers-office.jpg": [
+    "Pictures/38.jpg",
+    "Hospitality colleagues coordinating guest service"
+  ]
+};
+function selectedPhotoMarkup(markup){
+ return markup.replace(/assets\/([a-z0-9-]+\.(?:jpg|webp|png))/gi,(match,name)=>photoSelections[name]?'assets/'+photoSelections[name][0]:match).replace(/<img\b[^>]*>/g,tag=>{const item=Object.values(photoSelections).find(([file])=>tag.includes('src="assets/'+file+'"'));return item?tag.replace(/alt="[^"]*"/,'alt="'+item[1]+'"'):tag;});
+}
+
 const nav = [['index','Home'],['expertise','Expertise'],['projects','Projects'],['about','About Us'],['partners','Partners'],['insights','Insights & News']];
 const footerNav = [['index','Home'],['about','About Us'],['partners','Partners'],['projects','Projects'],['expertise','Expertise'],['insights','Insights & News'],['careers','Careers'],['contact','Contact Us']];
 const projects = [
@@ -23,7 +77,7 @@ function processServiceCard(i){const [name,,description]=serviceData[i];return `
 
 function pathwaySteps(features,category){return `<div class="service-selector"><div class="service-step-list" role="group" aria-label="Choose a ${category} service">${features.map((feature,i)=>({feature,i})).sort((a,b)=>category==='consultancy'?((a.i===6?-1:a.i)-(b.i===6?-1:b.i)):a.i-b.i).map(({feature:[name],i},position)=>`<button class="service-step" type="button" data-service-step="${i}" aria-pressed="false" aria-controls="service-${category}-${i}" aria-label="Spotlight ${name}"><span class="service-step-circle">${String(position+1).padStart(2,'0')}</span><span class="service-step-name">${name.startsWith('MEP (')?'MEP Consulting':name}</span></button>`).join('')}</div><div class="service-selector-footer"><p class="sr-only" data-spotlight-status role="status">All services shown.</p><button type="button" class="service-show-all" data-service-clear hidden>Show all services <span aria-hidden="true">↗</span></button></div></div>`;}
 function pathwayCards(features,category){
- const photos=category==='consultancy'?['zenith-advisory.jpg','zenith-commercial.jpg','wellness.jpg','zenith-vision.jpg','wellness.jpg','dining.jpg','zenith-commercial.jpg']:['zenith-operations.jpg','zenith-commercial.jpg','wellness.jpg','zenith-advisory.jpg','zenith-preopening.jpg','zenith-vision.jpg'];
+ const photos=category==='consultancy'?['Pictures/30.jpg','Pictures/49.jpg','Pictures/26.jpg','Pictures/81.jpg','Pictures/41.jpg','Pictures/58.jpg','Pictures/14.jpg']:category==='business'?['Pictures/58.jpg','Pictures/29.jpg','Pictures/56.jpg','Pictures/7.jpg','Pictures/38.jpg','Pictures/84.jpg']:['Pictures/18.jpg','Pictures/58.jpg','Pictures/21.jpg','Pictures/81.jpg','Pictures/80.jpg','Pictures/29.jpg'];
  const hoverPhotos=category==='consultancy'?['resort.jpg','zenith-preopening.jpg','zenith-advisory.jpg','dining.jpg','zenith-vision.jpg','zenith-commercial.jpg','zenith-preopening.jpg']:['zenith-preopening.jpg','zenith-vision.jpg','hero-resort.webp','resort.jpg','dining.jpg','zenith-commercial.jpg'];
  return features.map((feature,i)=>({feature,i})).sort((a,b)=>category==='consultancy'?((a.i===6?-1:a.i)-(b.i===6?-1:b.i)):a.i-b.i).map(({feature:[name,text],i},position)=>`<article id="service-${category}-${i}" class="service-scene process-service" tabindex="0" aria-label="${name}"><span class="service-card-number" aria-hidden="true">${String(position+1).padStart(2,'0')}</span><div class="service-scene-image">${image(photos[i],name,'service-base-image')}${image(hoverPhotos[i],'','service-hover-image').replace('loading="lazy"','loading="eager" aria-hidden="true"')}</div><div class="service-scene-content"><h3>${name}</h3><div class="service-scene-details"><div class="service-details-inner"><p>${text}</p>${link('service-'+(category==='management'?serviceIds[i]:category==='business'?businessRoutes[i]:consultancyRoutes[i])+'.html','Explore service','button gold')}</div></div></div></article>`).join('');
 }
@@ -144,7 +198,7 @@ for(const [id,wording] of Object.entries(displayCopy)){
 }
 for(const [before,after] of [
  ['Three ways. One stronger business.','Three ways.<br>One stronger business.'],
- ['Better decisions today. Stronger businesses tomorrow.',`Better decisions <span class="inline-heading-phrase"><span class="inline-image" aria-hidden="true">${image('wellness.jpg','')}</span> today.</span><br>Stronger businesses tomorrow.`],
+ ['Better decisions today. Stronger businesses tomorrow.',`Better decisions <span class="inline-heading-phrase"><span class="inline-image" aria-hidden="true">${image('Pictures/2.jpg','Hospitality advisers discussing plans')}</span> today.</span><br>Stronger businesses tomorrow.`],
  ['The people behind your decisions.','The people behind<br>your decisions.'],
  ['Insight for your next decision.','Insight for<br>your next decision.'],
  ['Better questions. Stronger decisions.','Better questions.<br>Stronger decisions.']
@@ -196,6 +250,6 @@ for(const [slug,[rawTitle,rawDescription,content]] of Object.entries(pages)){
   : (slug==='expertise'||slug==='service-legal-consultation')
   ? html.replace('<head>', '<head><meta http-equiv="refresh" content="0;url=index.html#services"><script>location.replace("index.html#services");</script>')
   : html;
- fs.writeFileSync(path.join(root,slug+'.html'),output);
+ fs.writeFileSync(path.join(root,slug+'.html'),selectedPhotoMarkup(output));
 }
 console.log('Built '+Object.keys(pages).length+' pages.');
