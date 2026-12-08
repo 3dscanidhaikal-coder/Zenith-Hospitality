@@ -8,3 +8,11 @@ node_modules/
 Thumbs.db
 dist/
 .vercel/
+
+# Superseded local image experiments
+assets/service-imagery-v2/
+assets/service-imagery-v3/
+assets/service-imagery-v4/
+assets/service-imagery-v6/
+assets/service-imagery-v5/mep-technical-coordination.jpg
+assets/service-imagery-v5/sustainability-resource-efficiency.jpg

@@ -1,0 +1,154 @@
+[
+  {
+    "category": "consultancy",
+    "index": 0,
+    "slug": "concept-product-dna",
+    "title": "Concept & Product DNA",
+    "base": "service-imagery-v5/concept-product-dna.jpg",
+    "hover": "service-documents-v7/concept-product-dna.jpg"
+  },
+  {
+    "category": "consultancy",
+    "index": 1,
+    "slug": "business-planning-feasibility",
+    "title": "Business Planning & Feasibility",
+    "base": "service-imagery-v5/business-planning-feasibility.jpg",
+    "hover": "service-documents-v7/business-planning-feasibility.jpg"
+  },
+  {
+    "category": "consultancy",
+    "index": 2,
+    "slug": "architectural-operational-guidance",
+    "title": "Architectural & Operational Guidance",
+    "base": "service-imagery-v5/architectural-operational-guidance.jpg",
+    "hover": "service-documents-v7/architectural-operational-guidance.jpg"
+  },
+  {
+    "category": "consultancy",
+    "index": 3,
+    "slug": "mep-technical-coordination",
+    "title": "MEP & Technical Coordination",
+    "base": "service-unbranded-v8/mep-technical-coordination.jpg",
+    "hover": "service-documents-v7/mep-technical-coordination.jpg"
+  },
+  {
+    "category": "consultancy",
+    "index": 4,
+    "slug": "sustainability-resource-efficiency",
+    "title": "Sustainability & Resource Efficiency",
+    "base": "service-unbranded-v8/sustainability-resource-efficiency.jpg",
+    "hover": "service-documents-v7/sustainability-resource-efficiency.jpg"
+  },
+  {
+    "category": "consultancy",
+    "index": 5,
+    "slug": "technology-systems-strategy",
+    "title": "Technology & Systems Strategy",
+    "base": "service-imagery-v5/technology-systems-strategy.jpg",
+    "hover": "service-documents-v7/technology-systems-strategy.jpg"
+  },
+  {
+    "category": "consultancy",
+    "index": 6,
+    "slug": "strategic-owner-advisory",
+    "title": "Strategic & Owner Advisory",
+    "base": "service-imagery-v5/strategic-owner-advisory.jpg",
+    "hover": "service-documents-v7/strategic-owner-advisory.jpg"
+  },
+  {
+    "category": "management",
+    "index": 0,
+    "slug": "preopening-operational-management",
+    "title": "Pre-opening & Operational Management",
+    "base": "service-imagery-v5/preopening-operational-management.jpg",
+    "hover": "service-documents-v7/preopening-operational-management.jpg"
+  },
+  {
+    "category": "management",
+    "index": 1,
+    "slug": "revenue-management",
+    "title": "Revenue Management",
+    "base": "service-imagery-v5/revenue-management.jpg",
+    "hover": "service-documents-v7/revenue-management.jpg"
+  },
+  {
+    "category": "management",
+    "index": 2,
+    "slug": "guest-experience-service",
+    "title": "Guest Experience & Service",
+    "base": "service-imagery-v5/guest-experience-service.jpg",
+    "hover": "service-documents-v7/guest-experience-service.jpg"
+  },
+  {
+    "category": "management",
+    "index": 3,
+    "slug": "maintenance-asset-care",
+    "title": "Maintenance & Asset Care",
+    "base": "service-imagery-v5/maintenance-asset-care.jpg",
+    "hover": "service-documents-v7/maintenance-asset-care.jpg"
+  },
+  {
+    "category": "management",
+    "index": 4,
+    "slug": "marketing-sales",
+    "title": "Marketing & Sales",
+    "base": "service-imagery-v5/marketing-sales.jpg",
+    "hover": "service-documents-v7/marketing-sales.jpg"
+  },
+  {
+    "category": "management",
+    "index": 5,
+    "slug": "financial-performance",
+    "title": "Financial Performance Management",
+    "base": "service-imagery-v5/financial-performance.jpg",
+    "hover": "service-documents-v7/financial-performance.jpg"
+  },
+  {
+    "category": "business",
+    "index": 0,
+    "slug": "accounting-reporting",
+    "title": "Accounting & Reporting",
+    "base": "service-imagery-v5/accounting-reporting.jpg",
+    "hover": "service-documents-v7/accounting-reporting.jpg"
+  },
+  {
+    "category": "business",
+    "index": 1,
+    "slug": "financial-control-cost-management",
+    "title": "Financial Control & Cost Management",
+    "base": "service-imagery-v5/financial-control-cost-management.jpg",
+    "hover": "service-documents-v7/financial-control-cost-management.jpg"
+  },
+  {
+    "category": "business",
+    "index": 2,
+    "slug": "operational-audits-improvement",
+    "title": "Operational Audits & Improvement",
+    "base": "service-imagery-v5/operational-audits-improvement.jpg",
+    "hover": "service-documents-v7/operational-audits-improvement.jpg"
+  },
+  {
+    "category": "business",
+    "index": 3,
+    "slug": "commercial-performance-advisory",
+    "title": "Commercial Performance Advisory",
+    "base": "service-imagery-v5/commercial-performance-advisory.jpg",
+    "hover": "service-documents-v7/commercial-performance-advisory.jpg"
+  },
+  {
+    "category": "business",
+    "index": 4,
+    "slug": "people-standards-systems",
+    "title": "People, Standards & Systems",
+    "base": "service-imagery-v5/people-standards-systems.jpg",
+    "hover": "service-documents-v7/people-standards-systems.jpg"
+  },
+  {
+    "category": "business",
+    "index": 5,
+    "slug": "procurement-business-support",
+    "title": "Procurement & Business Support",
+    "base": "service-imagery-v5/procurement-business-support.jpg",
+    "hover": "service-documents-v7/procurement-business-support.jpg"
+  }
+]
