@@ -1445,7 +1445,7 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 .project-case-hero{height:92svh;min-height:600px;max-height:1100px}
 .project-case-hero .expertise-hero-content{padding-bottom:110px}
 .project-case-hero h1{font-size:clamp(64px,9vw,140px);max-width:none}
-.project-overview{display:grid;grid-template-columns:1fr 1fr;gap:10%;scroll-margin-top:80px}
+.project-overview{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center;scroll-margin-top:80px}
 .project-overview .eyebrow,.project-section-heading .eyebrow,.project-gallery-heading .eyebrow{margin-bottom:24px}
 .project-overview-copy>p{color:var(--muted);max-width:60ch}
 .project-overview-copy>.project-lead{font-family:var(--serif);font-size:30px;line-height:1.35;color:var(--text);margin-bottom:24px}
@@ -1680,3 +1680,57 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 /* Preserve the supplied studio portrait framing. */
 .about-team-photo,.people-home .portrait-frame{aspect-ratio:2/3}
 .about-team-photo img,.people-home .portrait-frame img{object-position:center top}
+
+/* Project responsibilities and service links share a clear, top-aligned grid. */
+.project-contribution-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,100px);align-items:start}
+.project-contribution-copy .eyebrow{margin-bottom:22px}
+.project-contribution-copy h2{font-size:clamp(34px,3.3vw,48px);line-height:1.16;max-width:none}
+.project-contribution-body{margin-top:30px;max-width:52ch;color:var(--muted);font-size:16px;line-height:1.9}
+.project-contribution-body p+p{margin-top:18px}
+.project-services-panel{background:#eef1fb;border-top:3px solid #4e70e9;padding:32px 34px 14px;min-width:0}
+.project-services-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:14px}
+.project-services-panel-heading h3{font-family:var(--serif);font-size:30px;line-height:1.2}
+.project-services-panel-heading>span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.project-service-list{list-style:none;margin:0;padding:0}
+.project-service-list li+li{border-top:1px solid rgba(23,38,79,.14)}
+.project-service-list a{display:grid;grid-template-columns:24px minmax(0,1fr) 22px;gap:18px;align-items:start;padding:22px 0;color:var(--text);text-decoration:none;transition:color .25s ease}
+.project-service-index{font-size:11px;color:var(--muted);padding-top:5px;font-variant-numeric:tabular-nums}
+.project-service-name{font-family:var(--serif);font-size:clamp(21px,1.65vw,26px);line-height:1.35;overflow-wrap:break-word}
+.project-service-arrow{font-size:21px;line-height:1.5;transition:transform .3s ease}
+.project-service-list a:is(:hover,:focus-visible){color:#3455c5}
+.project-service-list a:is(:hover,:focus-visible) .project-service-arrow{transform:translate(3px,-3px)}
+.project-service-list a:focus-visible{outline:2px solid #4e70e9;outline-offset:5px}
+.project-back-row{padding-bottom:80px}
+.project-gallery-slide{flex-basis:min(74vw,1120px)}
+@media(max-width:1023px){.project-services-panel{padding:26px 24px 10px}.project-contribution-layout{gap:36px}}
+@media(max-width:767px){.project-contribution-layout{grid-template-columns:1fr;gap:34px}.project-contribution-body{font-size:14px;margin-top:22px}.project-contribution-copy h2{max-width:none;font-size:36px}.project-services-panel{padding:26px 22px 8px}.project-services-panel-heading h3{font-size:28px}.project-service-list a{padding:20px 0;gap:12px}.project-service-name{font-size:23px}.project-back-row{padding-bottom:55px}.project-gallery-slide{flex-basis:90%}.project-gallery-slide>img{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.project-service-list a,.project-service-arrow{transition:none}}
+
+/* A single service is presented as a focused feature rather than a sparse list. */
+.project-services-single{padding:34px 36px 36px;background:#eef1fb;border-top:3px solid #4e70e9;color:var(--text)}
+.project-services-single .project-services-panel-heading{margin-bottom:34px}
+.project-services-single .project-services-panel-heading h3{font-family:var(--sans);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+.project-services-single .project-services-panel-heading>span{display:none}
+.project-services-single .project-service-list a{grid-template-columns:minmax(0,1fr) 50px;gap:24px 18px;padding:0;color:var(--text)}
+.project-services-single .project-service-index{grid-column:1/-1;font-family:var(--serif);font-size:58px;line-height:1;color:#4e70e9;padding:0}
+.project-services-single .project-service-name{grid-column:1/-1;font-size:clamp(30px,2.7vw,43px);line-height:1.2;max-width:21ch}
+.project-service-explore{align-self:center;font-size:12px;letter-spacing:.02em;color:var(--text);padding-top:12px}
+.project-services-single .project-service-arrow{display:grid;place-items:center;width:50px;height:50px;border:1px solid rgba(23,38,79,.25);border-radius:50%;font-size:24px;transition:background .3s ease,border-color .3s ease,transform .3s ease}
+.project-services-single .project-service-list a:is(:hover,:focus-visible){color:var(--text)}
+.project-services-single .project-service-list a:is(:hover,:focus-visible) .project-service-arrow{background:#4e70e9;border-color:#4e70e9;color:#fff;transform:translate(2px,-2px)}
+@media(max-width:767px){.project-services-single{padding:28px}.project-services-single .project-services-panel-heading{margin-bottom:28px}.project-services-single .project-service-name{font-size:32px}.project-services-single .project-service-index{font-size:48px}}
+@media(prefers-reduced-motion:reduce){.project-services-single .project-service-arrow{transition:none}}
+
+/* Contact symbols share the footer's restrained icon scale. */
+.footer-contact-icon{display:block;width:17px;height:17px;flex:0 0 17px;color:var(--text)}
+.footer-top .footer-address{position:relative;padding-left:27px}
+.footer-address>.footer-contact-icon{position:absolute;left:0;top:4px}
+.footer-contact-details>a{display:flex;align-items:center;gap:10px}
+.footer-contact-details>a>span{min-width:0;overflow-wrap:anywhere}
+
+/* Keep both project actions together in the closing invitation. */
+.project-invitation-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.invitation .project-return-cta{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7);color:#fff;backdrop-filter:blur(12px)}
+.invitation .project-return-cta:is(:hover,:focus-visible){background:#4e70e9;border-color:#4e70e9;color:#fff}
+.project-gallery.section-space{padding-bottom:110px}
+@media(max-width:767px){.project-gallery.section-space{padding-bottom:70px}.project-invitation-actions{gap:12px}.project-invitation-actions .button{justify-content:space-between}}

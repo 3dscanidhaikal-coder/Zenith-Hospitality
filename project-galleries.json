@@ -1,0 +1,88 @@
+{
+  "dining": [
+    "projects/dining/nai-01-villa-arrival.jpg",
+    "projects/dining/nai-02-family-lounge.jpg",
+    "projects/dining/nai-03-yoga-preparation.jpg",
+    "projects/dining/nai-04-private-pool-service.jpg",
+    "projects/dining/nai-05-garden-suite.jpg",
+    "projects/dining/nai-07-spa-preparation.jpg",
+    "projects/dining/nai-08-timber-suite.jpg",
+    "projects/dining/nai-09-guided-wellness.jpg",
+    "projects/dining/09-pool-courtyard.jpg"
+  ],
+  "wellness": [
+    "Pictures/46.jpg",
+    "Pictures/8.jpg",
+    "Pictures/21.jpg"
+  ],
+  "helara": [
+    "projects/helara/01-landscape-walkthrough.jpg",
+    "projects/helara/02-suite-walkthrough.jpg",
+    "projects/helara/03-ocean-terrace.jpg",
+    "projects/helara/04-outdoor-bath.jpg"
+  ],
+  "vibe-nusa-dua": [
+    "projects/vibe-nusa-dua/vibe-02-room-preparation.jpg",
+    "projects/vibe-nusa-dua/vibe-03-cafe-service.jpg",
+    "projects/vibe-nusa-dua/vibe-04-evening-lounge.jpg",
+    "projects/vibe-nusa-dua/vibe-05-terrace-service.jpg",
+    "projects/vibe-nusa-dua/vibe-06-night-arrival.jpg",
+    "projects/vibe-nusa-dua/vibe-07-day-rooftop.jpg"
+  ],
+  "habbi-melasti": [
+    "projects/habbi-melasti/01-balcony.jpg",
+    "projects/habbi-melasti/02-rooftop.jpg",
+    "projects/habbi-melasti/03-kitchen-service.jpg",
+    "projects/habbi-melasti/04-living-room.jpg",
+    "projects/habbi-melasti/05-bedroom-preparation.jpg",
+    "projects/habbi-melasti/06-bedroom.jpg"
+  ],
+  "umalas-signature": [
+    "projects/umalas-signature/umalas-02-reception.jpg",
+    "projects/umalas-signature/umalas-03-restaurant.jpg",
+    "projects/umalas-signature/umalas-04-spa.jpg",
+    "projects/umalas-signature/umalas-05-residence-lounge.jpg",
+    "projects/umalas-signature/umalas-06-suite-housekeeping.jpg",
+    "projects/umalas-signature/umalas-07-ocean-view-suite.jpg",
+    "projects/umalas-signature/umalas-08-balcony.jpg",
+    "projects/umalas-signature/umalas-09-fitness-studio.jpg"
+  ],
+  "magnum-sanur": [
+    "projects/magnum-sanur/sanur-01-atrium.jpg",
+    "projects/magnum-sanur/sanur-02-terrace-pools.jpg",
+    "projects/magnum-sanur/sanur-03-firepit.jpg",
+    "projects/magnum-sanur/sanur-04-suite-lounge.jpg",
+    "projects/magnum-sanur/sanur-05-suite-preparation.jpg",
+    "projects/magnum-sanur/sanur-07-beach-cabanas.jpg",
+    "projects/magnum-sanur/sanur-08-resort-aerial.jpg",
+    "projects/magnum-sanur/sanur-09-coastal-aerial.jpg",
+    "projects/magnum-sanur/sanur-10-reception.jpg",
+    "projects/magnum-sanur/sanur-11-terrace-suite.jpg"
+  ],
+  "magnum-berawa": [
+    "projects/magnum-berawa/magnum-01-rooftop-bar.jpg",
+    "projects/magnum-berawa/magnum-03-reception.jpg",
+    "projects/magnum-berawa/magnum-04-suite-preparation.jpg",
+    "projects/magnum-berawa/magnum-05-private-pool.jpg",
+    "projects/magnum-berawa/magnum-06-sunset-suite.jpg",
+    "projects/magnum-berawa/magnum-07-lounge.jpg",
+    "projects/magnum-berawa/magnum-08-infinity-pool.jpg"
+  ],
+  "amara-umalas": [
+    "projects/amara-umalas/amara-01-reception.jpg",
+    "projects/amara-umalas/amara-03-villa-arrival.jpg",
+    "projects/amara-umalas/amara-04-bedroom-preparation.jpg",
+    "projects/amara-umalas/amara-05-guest-escort.jpg",
+    "projects/amara-umalas/amara-06-poolside-room.jpg",
+    "projects/amara-umalas/amara-07-room-check.jpg",
+    "projects/amara-umalas/amara-08-private-pool.jpg"
+  ],
+  "dharma-umalas": [
+    "projects/dharma-umalas/dharma-06-pool-courtyard.jpg",
+    "projects/dharma-umalas/dharma-08-pool-towel-service.jpg",
+    "projects/dharma-umalas/dharma-15-suite-preparation-v2.jpg",
+    "projects/dharma-umalas/dharma-16-living-room-service.jpg",
+    "projects/dharma-umalas/dharma-21-villa-lounge.jpg",
+    "projects/dharma-umalas/dharma-23-dining-service.jpg"
+  ]
+}

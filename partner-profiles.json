@@ -269,5 +269,34 @@
     "body": "",
     "services": [],
     "collaboration": []
+  },
+  {
+    "name": "Alpha Environmental Group",
+    "slug": "aeg",
+    "file": "partners/aeg.png",
+    "logoAlt": "Alpha Environmental Group (AEG) logo",
+    "category": "Environmental engineering & sustainability",
+    "headline": "Engineering a more sustainable future for hospitality.",
+    "cardIntro": "AEG provides water treatment, wastewater recycling, organic waste management and limescale protection solutions for hospitality and real estate developments.",
+    "intro": "PT Alpha Environmental Group (AEG) is a Bali-based environmental solutions company with over 20 years of international experience, specializing in sustainable water treatment, wastewater recycling and organic waste management.",
+    "body": "Working with specialist system integrators and technologies from Europe and Asia, AEG provides tailored solutions for hotels, resorts, residential communities and sustainable real estate developments.",
+    "href": "https://alphaenvironmentalgroups.com/",
+    "metaTitle": "Alpha Environmental Group (AEG)",
+    "metaDescription": "Discover Zenith Hospitality Global’s partnership with Alpha Environmental Group, supporting sustainable hospitality through water treatment, waste management and environmental solutions.",
+    "services": [],
+    "collaboration": [
+      [
+        "Sustainability from the beginning",
+        "Integrating water treatment, wastewater recycling and waste management considerations into early hospitality planning helps align environmental infrastructure with the property’s operational requirements and long-term sustainability objectives."
+      ],
+      [
+        "Operational efficiency & asset protection",
+        "AEG’s water and waste solutions complement Zenith’s operational approach by supporting responsible resource consumption, efficient waste handling and protection of water systems and equipment."
+      ],
+      [
+        "Complementary specialist expertise",
+        "Zenith contributes the hospitality strategy, operational planning and management perspective, while AEG provides specialist environmental technology and technical solutions appropriate to the project."
+      ]
+    ]
   }
 ]
