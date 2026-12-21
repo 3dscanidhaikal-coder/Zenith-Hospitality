@@ -258,14 +258,13 @@
   gallery.addEventListener('focusin',schedule);gallery.addEventListener('focusout',()=>setTimeout(schedule,0));gallery.addEventListener('click',schedule);
   document.addEventListener('visibilitychange',schedule);reduce.addEventListener('change',schedule);addEventListener('pagehide',()=>clearTimeout(timer),{once:true});
  }
- document.querySelectorAll('.filters button').forEach(button=>button.addEventListener('click',()=>{
-  const category=button.dataset.filter;let count=0;
-  document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.querySelector('#project-type')?.addEventListener('change',event=>{
+  const category=event.target.value;let count=0;
   document.querySelectorAll('.project-card').forEach(card=>{card.hidden=category!=='All'&&card.dataset.category!==category;if(!card.hidden){count++;card.classList.add('is-visible');}});
   document.querySelector('.portfolio-grid').classList.toggle('is-filtered',category!=='All');
   document.querySelector('.filter-status').textContent=`Showing ${count} ${category==='All'?'':category.toLowerCase()+' '}project${count===1?'':'s'}`;
   document.querySelector('.portfolio-empty').hidden=count!==0;
- }));
+ });
  const form=document.querySelector('#enquiry-form');
  form?.addEventListener('submit',e=>{
   e.preventDefault();if(!form.reportValidity())return;

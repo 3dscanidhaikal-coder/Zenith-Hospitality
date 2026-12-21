@@ -84,5 +84,14 @@
     "projects/dharma-umalas/dharma-16-living-room-service.jpg",
     "projects/dharma-umalas/dharma-21-villa-lounge.jpg",
     "projects/dharma-umalas/dharma-23-dining-service.jpg"
+  ],
+  "resort": [
+    "solvyn/01-reception.jpg",
+    "solvyn/02-bar-service.jpg",
+    "solvyn/03-restaurant-welcome.jpg",
+    "solvyn/04-spa.jpg",
+    "solvyn/05-cafe-preparation.jpg",
+    "solvyn/06-cafe-service.jpg",
+    "solvyn/07-hall-evening.jpg"
   ]
 }

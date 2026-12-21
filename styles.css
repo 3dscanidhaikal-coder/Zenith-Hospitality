@@ -1915,3 +1915,29 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 }
 .partner-drag-hint{gap:6px;font-size:11px}
 .partner-drag-cue,.partner-drag-cue svg{width:28px;height:16px}
+
+/* Keep phone gallery navigation close to the photographs. */
+@media(max-width:767px){
+ .project-gallery-slide figcaption{display:none}
+ .project-gallery-bottom{margin-top:18px}
+ .project-gallery-bottom .project-gallery-controls{margin-top:0}
+}
+
+/* Separate the mobile back control from the fixed menu. */
+@media(max-width:767px){body>.expertise-back{top:140px}}
+
+.project-filter-bar{margin:40px 0 35px}
+.project-type-filter{display:flex;flex-direction:column;gap:10px;max-width:320px}
+.project-type-filter>span{font-size:12px;font-weight:500;color:var(--muted)}
+.project-type-filter select{width:100%;min-height:52px;padding:12px 40px 12px 16px;border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--text);font:400 14px/1.5 var(--sans);cursor:pointer}
+@media(max-width:767px){.project-filter-bar{margin:25px 0 30px}.project-type-filter{max-width:none}.project-type-filter select{font-size:16px}}
+
+/* A restrained project filter with an inset chevron and consistent focus treatment. */
+.project-type-filter{gap:9px;max-width:340px}
+.project-type-filter>span{font-size:11px;letter-spacing:.04em;color:var(--muted)}
+.project-type-filter select{appearance:none;-webkit-appearance:none;min-height:56px;padding:16px 52px 16px 20px;background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2317264f' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;background-size:18px;border:1px solid rgba(23,38,79,.24);border-radius:3px;color:#17264f;font-size:13px;line-height:1.5;transition:border-color .25s,background-color .25s,box-shadow .25s}
+.project-type-filter select:hover{border-color:#4e70e9;background-color:#f5f7ff}
+.project-type-filter select:focus-visible{outline:0;border-color:#4e70e9;box-shadow:0 0 0 3px rgba(78,112,233,.13)}
+.project-type-filter option{background:#fff;color:#17264f}
+@media(max-width:767px){.project-type-filter{max-width:none}.project-type-filter select{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.project-type-filter select{transition:none}}

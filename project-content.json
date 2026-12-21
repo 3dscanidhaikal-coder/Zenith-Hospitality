@@ -3,7 +3,7 @@
     "id": "resort",
     "title": "Solvyn City",
     "category": "Mixed-use",
-    "image": "solvyn/about.jpg",
+    "image": "solvyn/header.jpg",
     "description": "An integrated hospitality and lifestyle development in Pandawa, Bali, planned around private villas, apartments, dining, surf, events and wellness. The phased concept brings accommodation and lifestyle experiences together in one destination.",
     "services": [
       "Strategic & Owner Advisory",
@@ -11,7 +11,17 @@
       "Architectural & Operational Guidance",
       "Pre-opening & Operational Management"
     ],
-    "contribution": "Prepared an integrated Product DNA working draft covering positioning, guest journeys, facility requirements, operating model, commercial logic and phased development. Zenith’s scope also includes pre-opening and operational management; delivery stage to confirm."
+    "contribution": "Prepared an integrated Product DNA working draft covering positioning, guest journeys, facility requirements, operating model, commercial logic and phased development. Zenith’s scope also includes pre-opening and operational management; delivery stage to confirm.",
+    "galleryAlts": [
+      "Guests welcomed at Solvyn City reception",
+      "Cocktail preparation and bar service at Solvyn Restaurant",
+      "Guests welcomed at Solvyn Restaurant",
+      "Massage treatment at Solvyn Spa",
+      "Pastry and coffee preparation at Solvyn Cafe",
+      "Coffee service for guests at Solvyn Cafe",
+      "Evening event at Solvyn Hall"
+    ],
+    "imageAlt": "Solvyn City coastal gardens and elevated walkway at sunset"
   },
   {
     "id": "dining",
