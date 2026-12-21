@@ -5,7 +5,8 @@
     "slug": "concept-product-dna",
     "title": "Concept & Product DNA",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/concept-product-dna-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/concept-product-dna-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/concept-product-dna-hover.jpg",
+    "hero": "service-heroes/concept-product-dna.webp"
   },
   {
     "category": "consultancy",
@@ -13,7 +14,8 @@
     "slug": "business-planning-feasibility",
     "title": "Business Planning & Feasibility",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/business-planning-feasibility-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/business-planning-feasibility-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/business-planning-feasibility-hover.jpg",
+    "hero": "service-heroes/business-planning-feasibility.webp"
   },
   {
     "category": "consultancy",
@@ -21,7 +23,8 @@
     "slug": "architectural-operational-guidance",
     "title": "Architectural & Operational Guidance",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/architectural-operational-guidance-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/architectural-operational-guidance-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/architectural-operational-guidance-hover.jpg",
+    "hero": "service-heroes/architectural-operational-guidance.webp"
   },
   {
     "category": "consultancy",
@@ -29,7 +32,8 @@
     "slug": "mep-technical-coordination",
     "title": "MEP & Technical Coordination",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/mep-technical-coordination-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/mep-technical-coordination-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/mep-technical-coordination-hover.jpg",
+    "hero": "service-heroes/mep-technical-coordination.webp"
   },
   {
     "category": "consultancy",
@@ -37,7 +41,8 @@
     "slug": "sustainability-resource-efficiency",
     "title": "Sustainability & Resource Efficiency",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/sustainability-resource-efficiency-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/sustainability-resource-efficiency-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/sustainability-resource-efficiency-hover.jpg",
+    "hero": "service-heroes/sustainability-resource-efficiency.webp"
   },
   {
     "category": "consultancy",
@@ -45,7 +50,8 @@
     "slug": "technology-systems-strategy",
     "title": "Technology & Systems Strategy",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/technology-systems-strategy-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/technology-systems-strategy-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/technology-systems-strategy-hover.jpg",
+    "hero": "service-heroes/technology-systems-strategy.webp"
   },
   {
     "category": "consultancy",
@@ -53,7 +59,8 @@
     "slug": "strategic-owner-advisory",
     "title": "Strategic & Owner Advisory",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/strategic-owner-advisory-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/strategic-owner-advisory-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/consultancy/strategic-owner-advisory-hover.jpg",
+    "hero": "service-heroes/strategic-owner-advisory.webp"
   },
   {
     "category": "management",
@@ -61,7 +68,8 @@
     "slug": "preopening-operational-management",
     "title": "Pre-opening & Operational Management",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/management/preopening-operational-management-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/preopening-operational-management-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/preopening-operational-management-hover.jpg",
+    "hero": "service-heroes/preopening-operational-management.webp"
   },
   {
     "category": "management",
@@ -69,7 +77,8 @@
     "slug": "revenue-management",
     "title": "Revenue Management",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/management/revenue-management-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/revenue-management-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/revenue-management-hover.jpg",
+    "hero": "service-heroes/revenue-management.webp"
   },
   {
     "category": "management",
@@ -77,7 +86,8 @@
     "slug": "guest-experience-service",
     "title": "Guest Experience & Service",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/management/guest-experience-service-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/guest-experience-service-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/guest-experience-service-hover.jpg",
+    "hero": "service-heroes/guest-experience-service.webp"
   },
   {
     "category": "management",
@@ -85,7 +95,8 @@
     "slug": "maintenance-asset-care",
     "title": "Maintenance & Asset Care",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/management/maintenance-asset-care-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/maintenance-asset-care-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/maintenance-asset-care-hover.jpg",
+    "hero": "service-heroes/maintenance-asset-care.webp"
   },
   {
     "category": "management",
@@ -93,7 +104,8 @@
     "slug": "marketing-sales",
     "title": "Marketing & Sales",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/management/marketing-sales-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/marketing-sales-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/marketing-sales-hover.jpg",
+    "hero": "service-heroes/marketing-sales.webp"
   },
   {
     "category": "management",
@@ -101,7 +113,8 @@
     "slug": "financial-performance",
     "title": "Financial Performance Management",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/management/financial-performance-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/financial-performance-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/management/financial-performance-hover.jpg",
+    "hero": "service-heroes/financial-performance.webp"
   },
   {
     "category": "business",
@@ -109,7 +122,8 @@
     "slug": "accounting-reporting",
     "title": "Accounting & Reporting",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/business/accounting-reporting-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/accounting-reporting-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/accounting-reporting-hover.jpg",
+    "hero": "service-heroes/accounting-reporting.webp"
   },
   {
     "category": "business",
@@ -117,7 +131,8 @@
     "slug": "financial-control-cost-management",
     "title": "Financial Control & Cost Management",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/business/financial-control-cost-management-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/financial-control-cost-management-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/financial-control-cost-management-hover.jpg",
+    "hero": "service-heroes/financial-control-cost-management.webp"
   },
   {
     "category": "business",
@@ -125,7 +140,8 @@
     "slug": "operational-audits-improvement",
     "title": "Operational Audits & Improvement",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/business/operational-audits-improvement-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/operational-audits-improvement-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/operational-audits-improvement-hover.jpg",
+    "hero": "service-heroes/operational-audits-improvement.webp"
   },
   {
     "category": "business",
@@ -133,7 +149,8 @@
     "slug": "commercial-performance-advisory",
     "title": "Commercial Performance Advisory",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/business/commercial-performance-advisory-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/commercial-performance-advisory-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/commercial-performance-advisory-hover.jpg",
+    "hero": "service-heroes/commercial-performance-advisory.webp"
   },
   {
     "category": "business",
@@ -141,7 +158,8 @@
     "slug": "people-standards-systems",
     "title": "People, Standards & Systems",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/business/people-standards-systems-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/people-standards-systems-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/people-standards-systems-hover.jpg",
+    "hero": "service-heroes/people-standards-systems.webp"
   },
   {
     "category": "business",
@@ -149,6 +167,7 @@
     "slug": "procurement-business-support",
     "title": "Procurement & Business Support",
     "base": "NEW EXPERTISE AND SERVICES PICTURES/business/procurement-business-support-thumbnail.jpg",
-    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/procurement-business-support-hover.jpg"
+    "hover": "NEW EXPERTISE AND SERVICES PICTURES/business/procurement-business-support-hover.jpg",
+    "hero": "service-heroes/procurement-business-support.webp"
   }
 ]

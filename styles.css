@@ -1944,3 +1944,29 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 
 /* Fit the mobile back control between the header and breadcrumb. */
 @media(max-width:767px){body>.expertise-back{top:116px}}
+/* Let iOS Safari and Android handle partner swipes with native momentum. */
+.partner-marquee.is-interactive{overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.partner-marquee.is-interactive::-webkit-scrollbar{display:none}
+.partner-marquee.is-interactive .partner-marquee-track{transform:none;will-change:auto}
+.partner-marquee.is-interactive .partner-original-logo{-webkit-touch-callout:none}
+/* Art-directed service heroes: landscape on large screens, original portrait on phones. */
+.service-detail-hero>.service-hero-picture{position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%}
+.service-hero-picture>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+/* Related-project navigation and service filtering. */
+.service-project-cta{margin-top:30px;min-height:54px}
+.project-filter-bar{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px}
+.project-filter-bar>.project-type-filter{flex:1 1 280px;width:100%;max-width:420px}
+.project-filter-reset{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:12px 8px;color:var(--text);font-size:13px;border:0;background:transparent;cursor:pointer}
+.project-filter-reset[hidden]{display:none}
+.project-filter-reset:hover{text-decoration:underline;text-underline-offset:4px}
+.project-filter-reset:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.portfolio>.filter-status{font-size:12px;color:var(--muted);margin:-15px 0 24px}
+#project-results{scroll-margin-top:120px}
+@media(max-width:767px){.project-filter-bar{gap:18px}.project-filter-bar>.project-type-filter{flex-basis:100%;max-width:none}.project-filter-reset{min-height:36px;padding-block:4px}.service-project-cta{margin-top:25px}}
+.service-detail-hero .service-project-cta{background:#fff;border-color:#fff;color:#020d3a}
+.service-detail-hero .service-project-cta:hover{background:#4e70e9;border-color:#4e70e9;color:#fff}
+.service-detail-hero .service-project-cta:focus-visible{outline:2px solid #fff;outline-offset:5px}
+#project-results{scroll-margin-top:180px}
+/* Reserve a quiet space below the header/back control when a service links here. */
+#project-results{scroll-margin-top:88px;padding-top:64px}
+html.lenis #project-results{scroll-margin-top:0}

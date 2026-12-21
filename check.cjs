@@ -4,7 +4,7 @@ for(const file of fs.readdirSync(root).filter(n=>n.endsWith('.html')&&n!=='qa.ht
  const html=fs.readFileSync(path.join(root,file),'utf8');
  for(const [,url]of html.matchAll(/(?:src|href)="([^"]+)"/g)){
   if(/^(https?:|mailto:|tel:|#)/.test(url))continue;
-  const [name,hash]=url.split('#'),target=path.join(root,name);
+  const [resource,hash]=url.split('#'),name=decodeURIComponent(resource.split('?')[0]),target=path.join(root,name);
   if(!fs.existsSync(target))errors.push(file+': missing '+name);
   else if(hash&&!fs.readFileSync(target,'utf8').includes('id="'+hash+'"'))errors.push(file+': missing #'+hash);
  }

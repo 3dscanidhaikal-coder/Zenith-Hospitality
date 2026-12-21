@@ -258,13 +258,41 @@
   gallery.addEventListener('focusin',schedule);gallery.addEventListener('focusout',()=>setTimeout(schedule,0));gallery.addEventListener('click',schedule);
   document.addEventListener('visibilitychange',schedule);reduce.addEventListener('change',schedule);addEventListener('pagehide',()=>clearTimeout(timer),{once:true});
  }
- document.querySelector('#project-type')?.addEventListener('change',event=>{
-  const category=event.target.value;let count=0;
-  document.querySelectorAll('.project-card').forEach(card=>{card.hidden=category!=='All'&&card.dataset.category!==category;if(!card.hidden){count++;card.classList.add('is-visible');}});
-  document.querySelector('.portfolio-grid').classList.toggle('is-filtered',category!=='All');
-  document.querySelector('.filter-status').textContent=`Showing ${count} ${category==='All'?'':category.toLowerCase()+' '}project${count===1?'':'s'}`;
-  document.querySelector('.portfolio-empty').hidden=count!==0;
- });
+ const projectType=document.querySelector('#project-type'),projectService=document.querySelector('#project-service');
+ if(projectType&&projectService){
+  const reset=document.querySelector('.project-filter-reset');
+  function filterProjects(updateUrl=false){
+   const category=projectType.value,service=projectService.value;
+   const filtered=category!=='All'||service!=='All';let count=0;
+   document.querySelectorAll('.project-card').forEach(card=>{
+    card.hidden=(category!=='All'&&card.dataset.category!==category)||(service!=='All'&&!card.dataset.services.split(' ').includes(service));
+    if(!card.hidden){count++;card.classList.add('is-visible');}
+   });
+   document.querySelector('.portfolio-grid').classList.toggle('is-filtered',filtered);
+   document.querySelector('.filter-status').textContent=`Showing ${count} project${count===1?'':'s'}`;
+   document.querySelector('.portfolio-empty').hidden=count!==0;
+   reset.hidden=!filtered;
+   if(updateUrl){
+    const url=new URL(location.href);
+    for(const [key,value] of [['type',category],['service',service]]){
+     if(value==='All')url.searchParams.delete(key);else url.searchParams.set(key,value);
+    }
+    history.pushState(null,'',url);
+   }
+  }
+  function restoreProjectFilters(){
+   const params=new URLSearchParams(location.search);
+   for(const [key,select] of [['type',projectType],['service',projectService]]){
+    const value=params.get(key);select.value=[...select.options].some(option=>option.value===value)?value:'All';
+   }
+   filterProjects();
+  }
+  projectType.addEventListener('change',()=>filterProjects(true));
+  projectService.addEventListener('change',()=>filterProjects(true));
+  reset.addEventListener('click',()=>{projectType.value=projectService.value='All';filterProjects(true);});
+  addEventListener('popstate',restoreProjectFilters);
+  restoreProjectFilters();
+ }
  const form=document.querySelector('#enquiry-form');
  form?.addEventListener('submit',e=>{
   e.preventDefault();if(!form.reportValidity())return;
