@@ -1734,3 +1734,184 @@ body .button,body.home .hero .button.outline{box-shadow:none}
 .invitation .project-return-cta:is(:hover,:focus-visible){background:#4e70e9;border-color:#4e70e9;color:#fff}
 .project-gallery.section-space{padding-bottom:110px}
 @media(max-width:767px){.project-gallery.section-space{padding-bottom:70px}.project-invitation-actions{gap:12px}.project-invitation-actions .button{justify-content:space-between}}
+
+/* Keep homepage photography edge-to-edge at every viewport aspect ratio. */
+.home .hero{width:100%;height:100vh;height:100dvh;min-height:100vh;min-height:100dvh;max-height:none}
+.home .hero-media{inset:0;width:100%;height:100%;max-width:none}
+.home .hero-media .hero-slide img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+/* Stay within the 7% overscan so scrolling never reveals an empty edge. */
+@keyframes hero-scroll-depth{from{transform:translateY(0)}to{transform:translateY(6%)}}
+
+/* Mobile hero captions sit above a separate scroll-cue area. */
+@media(max-width:767px){
+ .home .hero .hero-location{bottom:calc(106px + env(safe-area-inset-bottom,0px));line-height:1.5}
+ .home .hero .hero-note{bottom:calc(82px + env(safe-area-inset-bottom,0px));line-height:1.5}
+ .home .hero .hero-scroll{bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+ .home .hero-content{padding-bottom:160px}
+}
+.service-related .service-related-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:35px;margin-top:0;width:100%}
+.service-related .service-related-cards>.service-scene{aspect-ratio:4/5;min-height:0;margin:0}
+@media(max-width:767px){.service-related .service-related-cards{grid-template-columns:1fr;gap:25px}.service-related .service-related-cards>.service-scene{aspect-ratio:3/4;min-height:460px}}
+
+/* Service detail pages: an editorial overview and a readable, anchored scope. */
+.service-editorial-photo img{width:100%;height:100%;object-fit:cover}
+.service-editorial-block h2,.service-value h3{display:flex;align-items:center;gap:18px}
+.service-editorial-block h2 .expertise-icon{display:grid;place-items:center;flex:0 0 54px;width:54px;height:54px;padding:13px;background:#eef1fb;color:#4e70e9;border:1px solid rgba(78,112,233,.16)}
+.service-editorial-block h2 .expertise-icon svg{width:100%;height:100%}
+.service-value .expertise-icon{flex:none;width:23px;height:23px;color:#4e70e9}
+@media(max-width:767px){.service-editorial-photo{grid-column:1;grid-row:auto;aspect-ratio:4/3;max-height:none}.service-editorial-block h2{gap:13px}.service-editorial-block h2 .expertise-icon{flex-basis:44px;width:44px;height:44px;padding:10px}}
+.service-detail-hero::before{background:linear-gradient(0deg,rgba(2,13,58,.8),rgba(2,13,58,.08) 80%)}
+.service-detail-hero>img{object-position:center 42%}
+.service-detail-hero h1{max-width:1100px;font-size:clamp(44px,6.5vw,96px);line-height:1.1;text-wrap:balance}
+.service-hero-link{display:inline-flex;align-items:center;gap:25px;margin-top:30px;color:#fff;font-size:13px;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:8px}
+.service-editorial-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.4fr);column-gap:9%;row-gap:35px;align-items:start;scroll-margin-top:100px}
+.service-editorial-lead{max-width:760px;font-size:17px;line-height:1.9}
+.service-editorial-lead p:first-child{color:var(--muted)}
+.service-value{padding:30px;background:#eef1fb;border-top:2px solid #4e70e9}
+.service-value h3{font-family:var(--sans);font-size:13px;font-weight:500;margin-bottom:18px}
+.service-value p{font-size:15px;line-height:1.85}
+.service-detail-body{display:grid;grid-template-columns:260px minmax(0,1fr);gap:9%;align-items:start}
+.service-section-nav{position:sticky;top:125px;display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.service-section-nav>a:not(.button){width:100%;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.6;transition:color .3s}
+.service-section-nav>a:not(.button):hover{color:#4e70e9}
+.service-section-nav .button{margin-top:28px;white-space:normal;gap:18px}
+.service-editorial-block{position:relative;border-top:1px solid var(--line);padding:38px 0 65px;scroll-margin-top:120px}
+.service-section-number{display:block;font-size:12px;color:#4e70e9;margin-bottom:22px}
+.service-editorial-block h2{font-size:clamp(28px,2.7vw,40px);margin-bottom:25px}
+.service-editorial-block>p{max-width:760px;font-size:16px;line-height:1.9}
+.service-deliverables ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 35px;padding:15px 30px;margin:30px 0 0;background:#eef1fb}
+.service-deliverables li{position:relative;padding:22px 0 22px 21px;font-size:14px;line-height:1.8;border-bottom:1px solid var(--line)}
+.service-deliverables li::before{content:'+';position:absolute;left:0;color:#4e70e9}
+.service-deliverables li:nth-last-child(-n+2){border-bottom:0}
+.service-discussion{margin-top:36px;padding-left:25px;border-left:2px solid #4e70e9}
+.service-discussion p{font:400 clamp(23px,2vw,30px)/1.4 var(--serif);max-width:650px;margin-bottom:25px;text-wrap:balance}
+.service-related{padding-top:60px}
+.service-related-heading{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-bottom:35px}
+.service-related-heading h2{font-size:clamp(30px,3vw,44px)}
+.service-related-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.service-related-links>a{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:27px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:400 24px/1.4 var(--serif);transition:color .3s}
+.service-related-links>a:hover{color:#4e70e9}
+.service-related-links img{flex:none;width:22px;height:22px}
+@media(max-width:1023px){.service-detail-body{grid-template-columns:210px minmax(0,1fr);gap:6%}.service-editorial-intro{column-gap:6%;grid-template-columns:minmax(0,1fr) 260px}.service-deliverables ul{grid-template-columns:1fr}.service-deliverables li:nth-last-child(2){border-bottom:1px solid var(--line)}}
+@media(max-width:767px){.service-detail-hero h1{font-size:clamp(38px,10vw,60px)}.service-editorial-intro{grid-template-columns:1fr;gap:28px}.service-editorial-intro>h2{grid-column:auto}.service-editorial-lead{font-size:15px}.service-value{padding:25px}.service-detail-body{grid-template-columns:1fr;gap:35px}.service-section-nav{position:static;display:grid;grid-template-columns:1fr;gap:0}.service-section-nav .button{display:none}.service-editorial-block{padding:28px 0 45px;scroll-margin-top:100px}.service-editorial-block>p{font-size:15px}.service-deliverables ul{padding:8px 22px;margin-top:25px}.service-deliverables li{padding-block:18px}.service-related{padding-top:35px}.service-related-heading{display:block}.service-related-heading .text-link{margin-top:22px}.service-related-links{grid-template-columns:1fr;gap:20px}.service-related-links>a{font-size:23px}.service-discussion{padding-left:20px}}
+
+/* Service overview: one image alongside one cohesive content column. */
+.service-editorial-intro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(35px,6vw,95px);align-items:center}
+.service-editorial-photo{grid-column:auto;grid-row:auto;width:100%;height:clamp(460px,42vw,640px);aspect-ratio:auto;max-height:none;overflow:hidden;margin:0}
+.service-overview-copy{min-width:0}
+.service-overview-copy>h2{font-size:clamp(32px,3vw,48px);line-height:1.25;margin-bottom:28px;max-width:650px}
+.service-overview-copy .service-editorial-lead{font-size:15px;line-height:1.85;max-width:650px}
+.service-overview-copy .service-value{margin-top:30px;padding:22px 25px;background:#eef1fb;border-top:0;border-left:2px solid #4e70e9}
+.service-overview-copy .service-value h3{margin-bottom:12px}
+.service-overview-copy .service-value p{font-size:14px;line-height:1.8}
+@media(max-width:1023px){.service-editorial-intro{gap:35px}.service-editorial-photo{height:560px}.service-overview-copy>h2{font-size:32px}}
+@media(max-width:767px){.service-editorial-intro{grid-template-columns:1fr;gap:32px}.service-editorial-photo{grid-column:auto;grid-row:auto;height:auto;aspect-ratio:4/3}.service-overview-copy>h2{font-size:32px;margin-bottom:23px}.service-overview-copy .service-value{padding:20px;margin-top:25px}}
+
+/* One related service at a time on phones, with controls at the card edges. */
+.service-related-carousel{position:relative}
+.service-related-controls,.service-related-count{display:none}
+@media(max-width:767px){
+ .service-related .service-related-heading{display:flex;flex-direction:column;align-items:flex-start;gap:22px;margin-bottom:28px}
+ .service-related-heading h2{margin:0;line-height:1.2}
+ .service-related .service-related-heading>a{margin:0}
+ .service-related .service-related-cards{display:block}
+ .service-related .service-related-cards>.service-scene{width:100%;aspect-ratio:3/4;min-height:480px;margin:0}
+ .service-related-controls{display:block}
+ .service-related-controls button{position:absolute;top:calc((100% - 38px)/2);transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(23,38,79,.2);border-radius:50%;background:rgba(248,249,251,.96);color:#17264f;z-index:3;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+ .service-related-controls [data-related-prev]{left:10px}
+ .service-related-controls [data-related-next]{right:10px}
+ .service-related-controls img{width:20px;height:20px}
+ .service-related-count{display:block;height:20px;margin:18px 0 0;text-align:center;font-size:12px;color:var(--muted);line-height:20px}
+}
+
+/* Compact phone navigation: carousel arrows below the card, no duplicate section menu. */
+@media(max-width:767px){
+ .service-section-nav{display:none}
+ .service-related-controls{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:22px}
+ .service-related-controls button{position:static;transform:none;background:transparent;box-shadow:none}
+ .service-related-count{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+}
+
+/* Keep the three expertise choices in one row on phones, as on desktop. */
+@media(max-width:767px){
+ .home .pathway-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-block:28px 24px}
+ .home .pathway-tabs [role=tab]{min-height:200px;padding:14px 8px;min-width:0}
+ .home .pathway-tab-top{margin-bottom:16px}
+ .home .pathway-tabs .pathway-tab-name{font-size:clamp(11px,3.5vw,17px);line-height:1.2;letter-spacing:-.03em;min-height:3.6em;overflow-wrap:normal;text-wrap:balance}
+ .home .pathway-tab-name>span{font-size:9px;line-height:1.4;margin-bottom:6px}
+ .home .pathway-tabs .pathway-tab-caption{font-size:9px;line-height:1.55;margin-top:auto;padding-top:14px}
+ .home .pathway-tab-arrow{width:22px;height:22px;font-size:12px}
+}
+
+/* Phone visitors go straight from the category introduction to service cards. */
+@media(max-width:767px){.home .service-pathways .service-selector{display:none}}
+
+.service-steps-toggle{display:none}
+@media(max-width:767px){
+ .service-steps-toggle{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;padding:15px 0;margin:0 0 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left;font-size:12px}
+ .service-steps-toggle>span{font-size:20px;line-height:1}
+ .home .service-pathways .service-selector.is-expanded{display:block;padding-top:8px}
+}
+
+/* Native disclosure keeps the mobile steps switch available without script timing. */
+.service-steps-disclosure>summary{display:none}
+.service-steps-disclosure:not([open])>.service-selector{display:block}
+@media(max-width:767px){
+ .service-steps-disclosure>summary{display:flex;list-style:none;cursor:pointer}
+ .service-steps-disclosure>summary::-webkit-details-marker{display:none}
+ .service-steps-disclosure .steps-label-open{display:none}
+ .service-steps-disclosure[open] .steps-label-open{display:inline}
+ .service-steps-disclosure[open] .steps-label-closed{display:none}
+ .service-steps-disclosure .steps-toggle-mark::after{content:'+'}
+ .service-steps-disclosure[open] .steps-toggle-mark::after{content:'−'}
+ .home .service-pathways .service-steps-disclosure[open]>.service-selector{display:block;padding-top:8px}
+ .home .service-pathways .service-steps-disclosure:not([open])>.service-selector{display:none}
+}
+@media(min-width:768px){.service-steps-disclosure{display:contents}.service-steps-disclosure>.service-selector{display:block!important}}
+.service-steps-disclosure{display:none}
+@media(max-width:767px){
+ .service-steps-disclosure{display:block}
+ .home .service-pathways .service-steps-disclosure+ .service-selector{display:none}
+ .home .service-pathways .service-steps-disclosure[open]+ .service-selector{display:block;padding-top:8px}
+}
+
+@media(max-width:767px){
+ .home .pathway-tabs [role=tab]{min-height:145px}
+ .home .pathway-tabs .pathway-tab-caption{display:none}
+ .home .pathway-tabs .is-caption-visible .pathway-tab-caption{display:block}
+ .home .pathway-card-panel>.pathway-card-intro{display:none}
+ .home .service-steps-disclosure>summary{gap:13px;padding:15px 16px;margin:0 0 25px;background:#eef1fb;border:1px solid rgba(78,112,233,.22);border-radius:3px;min-height:74px}
+ .service-steps-toggle>.steps-shortcut-icon{display:flex;flex-direction:column;justify-content:center;gap:2px;width:36px;height:38px;flex:none;background:#fff;border:1px solid rgba(78,112,233,.25);font:500 10px/1.1 var(--sans);text-align:center;color:#4e70e9}
+ .steps-shortcut-icon>span{font-size:10px}
+ .service-steps-toggle>.steps-toggle-copy{flex:1;font-size:12px;line-height:1.5}
+ .steps-toggle-copy>small{display:block;margin-top:3px;font:400 10px/1.5 var(--sans);color:var(--muted)}
+ .service-steps-toggle>.steps-toggle-mark{display:grid;place-items:center;flex:none;width:25px;height:25px;font-size:18px;border-radius:50%;border:1px solid rgba(23,38,79,.22)}
+}
+
+/* Each phone tab keeps its own height when another tab reveals its caption. */
+@media(max-width:767px){
+ .home .pathway-tabs{align-items:start}
+ .home .pathway-tabs [role=tab]{align-self:start}
+}
+@media(max-width:767px){
+ .service-steps-toggle>.steps-shortcut-icon{display:grid;place-items:center;border:0;background:transparent;width:30px;height:32px}
+ .steps-shortcut-icon svg{width:26px;height:26px}
+}
+
+.partner-drag-hint{display:flex;justify-content:center;align-items:center;gap:10px;margin:18px 0 0;font-size:11px;line-height:1.5;color:var(--muted)}
+.partner-drag-cue{display:block;width:40px;height:20px;color:#4e70e9}
+.partner-drag-cue svg{width:40px;height:20px}
+.partner-hint-touch{display:none}
+.partner-marquee.is-interactive{cursor:grab}
+.partner-marquee.is-dragging{cursor:grabbing}
+@media(hover:none),(pointer:coarse){.partner-hint-desktop{display:none}.partner-hint-touch{display:inline}}
+@media(prefers-reduced-motion:no-preference){.partner-marquee-section:not(.has-explored-partners) .partner-drag-cue{animation:partner-drag-cue 2.8s ease-in-out infinite}@keyframes partner-drag-cue{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}}
+@media(max-width:767px){.partner-hint-desktop{display:none}.partner-hint-touch{display:inline}}
+
+/* Show the complete supplied editorial artwork and center the phone hero captions. */
+.home .journal-thumbnail{aspect-ratio:4/3}
+@media(max-width:767px){
+ .home .hero .hero-location,.home .hero .hero-note{left:20px;right:20px;text-align:center;max-width:none}
+}
+.partner-drag-hint{gap:6px;font-size:11px}
+.partner-drag-cue,.partner-drag-cue svg{width:28px;height:16px}

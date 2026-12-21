@@ -30,7 +30,7 @@
   if(!drag||drag.id!==event.pointerId)return;
   const dx=event.clientX-drag.x;
   if(!drag.moved&&Math.abs(dx)<6)return;
-  if(!drag.moved){drag.moved=true;viewport.setPointerCapture(event.pointerId);viewport.classList.add('is-dragging');}
+  if(!drag.moved){drag.moved=true;viewport.setPointerCapture(event.pointerId);viewport.classList.add('is-dragging');viewport.closest('.partner-marquee-section').classList.add('has-explored-partners');}
   if(animation){const time=drag.time-dx/width*duration;animation.currentTime=((time%duration)+duration)%duration;}
   else viewport.scrollLeft=drag.scroll-dx;
  });

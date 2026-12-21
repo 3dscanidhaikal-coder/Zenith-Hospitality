@@ -1,0 +1,325 @@
+[
+  {
+    "id": "business-concept-development",
+    "code": "C01",
+    "headline": "Before you develop the property, define the business it needs to become.",
+    "question": "Am I creating the right product for the right market?",
+    "risk": "A concept shaped mainly by aesthetics or personal preferences may lack a clear guest proposition, demand fit or viable operating model.",
+    "response": "We define Product DNA, market positioning, guest segments, experience principles, property programme and operating concept, subject to scope.",
+    "value": "A clearer development brief, stronger alignment between product and target market, and fewer avoidable concept changes.",
+    "when": "Before a development brief is fixed, when exploring a new hospitality concept, or when repositioning an existing property.",
+    "how": "We develop the brief with the owner and align it with market, design and operating priorities. The agreed concept gives appointed specialists a common direction.",
+    "deliverables": [
+      "Product DNA and positioning brief",
+      "Target guest segments and experience principles",
+      "Property programme and operating concept",
+      "Priorities for the next development decisions"
+    ]
+  },
+  {
+    "id": "business-plan-creation",
+    "code": "C02",
+    "headline": "A strong investment case begins with assumptions you can challenge.",
+    "question": "Will the investment support a viable hospitality business?",
+    "risk": "Optimistic revenue assumptions, understated costs and untested funding requirements may create a weak investment case.",
+    "response": "We build a structured business plan with revenue and cost assumptions, capital and pre-opening needs, cash-flow scenarios and sensitivities, as agreed.",
+    "value": "Better visibility of the investment case, funding requirements and downside exposure; a clearer basis for owner decisions.",
+    "when": "Before committing capital, preparing funding discussions or agreeing the development and pre-opening budget.",
+    "how": "We agree the model inputs with the owner, identify assumptions that need validation and compare scenarios. Forecasts support decisions; they do not guarantee investment returns.",
+    "deliverables": [
+      "Revenue and operating-cost assumptions",
+      "Capital and pre-opening requirements",
+      "Cash-flow scenarios and sensitivities",
+      "Business plan and assumption register"
+    ]
+  },
+  {
+    "id": "architectural-guidance",
+    "code": "C03",
+    "headline": "Beautiful design must also work as a business.",
+    "question": "Will the property function as well as it looks?",
+    "risk": "Poorly considered guest circulation, service routes and back-of-house capacity can increase operating complexity and cost.",
+    "response": "We translate operating requirements into design inputs and review functional layouts, guest and service flows with appointed architects.",
+    "value": "A more practical layout, stronger guest journey and clearer operating requirements before design is fixed.",
+    "when": "During concept design and layout development, while guest routes, service flows and functional spaces can still be adjusted.",
+    "how": "We work alongside the owner and appointed architects, translating operating needs into practical design inputs. Architects retain professional design responsibility.",
+    "deliverables": [
+      "Operational requirements for the design brief",
+      "Guest and service-flow review",
+      "Back-of-house and functional-space recommendations",
+      "Prioritised layout comments for the design team"
+    ]
+  },
+  {
+    "id": "mep-consulting",
+    "code": "C04",
+    "headline": "Technical decisions shape guest comfort and operating costs long after opening.",
+    "question": "Will the building systems support comfort and efficient operation?",
+    "risk": "Poorly coordinated mechanical, electrical and plumbing systems can contribute to guest discomfort, utility costs and maintenance challenges.",
+    "response": "We define hospitality performance requirements and coordinate them with appointed MEP specialists; review operational and maintenance implications.",
+    "value": "Clearer performance brief, improved coordination and better-informed lifecycle-cost choices.",
+    "when": "Before building systems are specified, during technical coordination or when reviewing operational and maintenance requirements.",
+    "how": "We align the owner, operating team and appointed MEP specialists around hospitality requirements. Technical design, calculations, certification and specialist sign-offs remain with the appointed professionals.",
+    "deliverables": [
+      "Hospitality performance requirements",
+      "Guest-comfort and service considerations",
+      "Operational and maintenance review inputs",
+      "Coordination priorities for MEP specialists"
+    ]
+  },
+  {
+    "id": "sustainability-practices",
+    "code": "C05",
+    "headline": "Resource efficiency should be designed into the business, not added as a slogan.",
+    "question": "How can we make resource efficiency part of a viable business?",
+    "risk": "Water, energy and waste inefficiencies can create avoidable operating costs and environmental exposure.",
+    "response": "We identify practical resource-use priorities, review baseline assumptions and align potential measures with asset type, operating model and appointed specialists.",
+    "value": "Better-informed resource decisions and a clearer basis for evaluating cost and environmental performance.",
+    "when": "When shaping a new project or reviewing energy, water and waste priorities at an operating property.",
+    "how": "We review available baseline information with the owner and operating team, then coordinate practical options with the relevant specialists. Measures are assessed against the asset and operating model.",
+    "deliverables": [
+      "Resource-use baseline and assumptions review",
+      "Energy, water and waste priorities",
+      "Operational implications of proposed measures",
+      "A basis for tracking resource performance"
+    ]
+  },
+  {
+    "id": "technology-integration",
+    "code": "C06",
+    "headline": "Choose the operating model before choosing the technology.",
+    "question": "Are we choosing systems that actually support the operation?",
+    "risk": "Fragmented technology, duplicate tools and poorly defined workflows may increase manual work and recurring costs.",
+    "response": "We define requirements for property management systems (PMS), point of sale (POS), guest systems and integrations; support vendor evaluation and coordination.",
+    "value": "Systems better aligned to service delivery, data visibility and the people who use them.",
+    "when": "Before selecting or replacing systems, introducing integrations or redesigning workflows that depend on technology.",
+    "how": "We start with operating requirements and the people using the systems, then support vendor evaluation and coordination. Responsibilities for supply, implementation and support are agreed with the selected providers.",
+    "deliverables": [
+      "Property management and point-of-sale requirements",
+      "Guest-system and workflow requirements",
+      "Integration and interface priorities",
+      "Vendor evaluation and coordination inputs"
+    ]
+  },
+  {
+    "id": "strategic-owner-advisory",
+    "code": "C07",
+    "headline": "Make the right decisions before they become expensive to reverse.",
+    "question": "Which opportunity, concept, operating model or strategic partner is right for my investment?",
+    "risk": "Committing capital or appointing specialists before objectives and alternatives are clear can lock in an unsuitable development direction.",
+    "response": "We assess opportunity, market context, options and dependencies; provide a decision brief and prioritised actions. Coordinate owner-side strategic reviews or representation only under an agreed mandate.",
+    "value": "Clearer options, risks and trade-offs before commitment; a stronger basis for timely decisions and accountability.",
+    "when": "Before a major hospitality decision, when comparing development directions or operating models, or when an owner needs a structured strategic review.",
+    "how": "We agree the decision to be supported, review the available options and set out priorities with the owner. Representation or governance responsibilities require a written mandate; regulated investment, legal and financial advice remain outside this service.",
+    "deliverables": [
+      "Opportunity and strategic-options review",
+      "Operating-model and partner-selection criteria",
+      "Decision brief with risks and trade-offs",
+      "Prioritised actions and accountability"
+    ]
+  },
+  {
+    "id": "operational-management",
+    "code": "M01",
+    "headline": "A completed building is not an opening-ready business.",
+    "question": "Will the business be ready to open, and who will run it afterwards?",
+    "risk": "A completed building can still lack trained people, tested systems and opening controls. Weak accountability after opening can undermine performance.",
+    "response": "We coordinate the pre-opening critical path, procurement, recruitment, training, standard operating procedures and readiness checks. Within an agreed operating mandate, we support transition, daily leadership, standards and performance reviews.",
+    "value": "A prepared opening team, clearer readiness decisions, consistent delivery and ongoing accountability.",
+    "when": "While preparing for opening, transitioning into operation or addressing gaps in day-to-day leadership and accountability.",
+    "how": "We agree the opening or operating mandate, reporting lines and reserved owner decisions. Readiness reviews inform the owner’s opening decision, with technical sign-offs provided by appointed specialists.",
+    "deliverables": [
+      "Pre-opening critical path and readiness checks",
+      "Procurement, recruitment and training coordination",
+      "Standard operating procedures and systems preparation",
+      "Operating leadership, standards and performance reviews"
+    ]
+  },
+  {
+    "id": "revenue-management",
+    "code": "M02",
+    "headline": "High occupancy is not the same as strong commercial performance.",
+    "question": "Are we capturing the right demand at the right price?",
+    "risk": "Occupancy alone can conceal weak rate strategy, inefficient distribution or missed revenue opportunities.",
+    "response": "We review demand, pricing, booking pace, inventory, segmentation and channel performance to guide revenue decisions.",
+    "value": "Better-informed pricing and distribution, with a focus on revenue quality and commercial contribution.",
+    "when": "When pricing, booking pace, channel mix or market demand need closer review, even if occupancy appears healthy.",
+    "how": "We review the property’s commercial data with the owner and revenue team, agree decision routines and evaluate the effect of pricing and distribution choices. Scope and access are defined at appointment.",
+    "deliverables": [
+      "Demand and booking-pace review",
+      "Pricing and inventory priorities",
+      "Segmentation and channel-performance analysis",
+      "Revenue decision and review routines"
+    ]
+  },
+  {
+    "id": "guest-experience-and-services",
+    "code": "M03",
+    "headline": "The experience is not what the hotel promises. It is what the guest receives.",
+    "question": "How can we turn the concept into a consistent guest experience?",
+    "risk": "An attractive property may lose its differentiation if service is inconsistent or does not meet the intended guest’s expectations.",
+    "response": "We define guest journeys, service standards, personalisation priorities and training or delivery routines as agreed.",
+    "value": "A more coherent experience and a clearer basis for service quality, satisfaction and loyalty.",
+    "when": "When preparing a service concept for opening, improving consistency or aligning daily delivery with the intended guest experience.",
+    "how": "We work with the owner and operating team to translate the guest promise into practical standards and routines. Training and delivery responsibilities are agreed around the team and operating mandate.",
+    "deliverables": [
+      "Guest-journey and service blueprint",
+      "Service standards and personalisation priorities",
+      "Training and delivery routines",
+      "Guest-feedback and service-quality review priorities"
+    ]
+  },
+  {
+    "id": "maintenance-and-upkeep",
+    "code": "M04",
+    "headline": "The cost of maintenance is often easier to manage before defects become failures.",
+    "question": "How do we protect the property before problems become expensive?",
+    "risk": "Deferred upkeep can affect comfort, service availability, asset condition and future repair costs.",
+    "response": "We coordinate condition reviews, preventive maintenance routines, defect follow-up and asset-care priorities with the owner and specialists.",
+    "value": "Better visibility of property condition, planned interventions and fewer avoidable disruptions.",
+    "when": "When establishing preventive care, reviewing property condition or dealing with recurring defects and service interruptions.",
+    "how": "We coordinate priorities with the owner, maintenance team and appointed specialists. The scope sets out inspection routines, escalation responsibilities and the owner’s approval of interventions.",
+    "deliverables": [
+      "Property-condition review priorities",
+      "Preventive maintenance routines",
+      "Defect follow-up and action tracking",
+      "Asset-care and planned-intervention priorities"
+    ]
+  },
+  {
+    "id": "marketing-and-sales",
+    "code": "M05",
+    "headline": "Marketing must attract the right demand, not merely generate attention.",
+    "question": "Are we reaching the right guests at a sustainable acquisition cost?",
+    "risk": "Weak positioning and overdependence on intermediaries may reduce demand quality and commercial contribution.",
+    "response": "We align market segments, positioning, sales channels, campaign priorities, direct-booking strategy and reporting with the commercial team.",
+    "value": "Clearer market direction and a more informed basis for allocating marketing and sales resources.",
+    "when": "When clarifying market positioning, reviewing acquisition costs or aligning campaigns and sales channels with the right guest segments.",
+    "how": "We align priorities with the owner and commercial team, agree channel and campaign responsibilities and review reporting. Performance is assessed using agreed data and attribution.",
+    "deliverables": [
+      "Target segments and positioning priorities",
+      "Sales-channel and campaign direction",
+      "Direct-booking strategy priorities",
+      "Commercial reporting and review routines"
+    ]
+  },
+  {
+    "id": "finance-management-and-accounting",
+    "code": "M06",
+    "headline": "Owners need more than numbers. They need to understand what the numbers mean.",
+    "question": "Do we know what is really driving the property’s performance?",
+    "risk": "Late or incomplete management reports can conceal cost variance, cash pressures and operational inefficiencies.",
+    "response": "We provide agreed budgeting, financial reporting, performance analysis, forecasts and oversight; coordinate accounting inputs where applicable.",
+    "value": "More transparent financial performance and a stronger basis for owner and management decisions.",
+    "when": "When owners need clearer budgets, forecasts and operating reports, or when cost variance and cash pressures need closer attention.",
+    "how": "We agree financial oversight within the operating mandate and coordinate inputs with the property team. Standalone bookkeeping is a separate scope; statutory, tax and regulated work remain with authorised professionals.",
+    "deliverables": [
+      "Budgeting and management-reporting framework",
+      "Operating-performance and variance analysis",
+      "Forecasts and financial review routines",
+      "Coordination of accounting inputs and owner reporting"
+    ]
+  },
+  {
+    "id": "accounting-reporting",
+    "code": "BS01",
+    "headline": "Reliable decisions begin with reliable numbers.",
+    "question": "Can I trust the information used to make decisions?",
+    "risk": "Incomplete records or delayed reconciliations may hide discrepancies, weaken controls and delay decisions.",
+    "response": "We agree transaction records, reconciliation routines, accounting controls and a reporting calendar; resolve exceptions with the client.",
+    "value": "More reliable inputs to management decisions and clearer visibility over cash and expenses.",
+    "when": "When records, reconciliations or reporting are incomplete, delayed or difficult to rely on for management decisions.",
+    "how": "We agree the records, reporting calendar and exception-resolution process with the client and existing team. This is a defined standalone service; statutory audit, tax and regulated work require authorised professionals.",
+    "deliverables": [
+      "Transaction-record requirements",
+      "Reconciliation routines and exception follow-up",
+      "Accounting-control priorities",
+      "An agreed reporting calendar"
+    ]
+  },
+  {
+    "id": "financial-control-cost-management",
+    "code": "BS02",
+    "headline": "A recurring cost can become an expensive habit.",
+    "question": "Where is money being lost, and what can we control?",
+    "risk": "Unreviewed variances, weak purchasing controls and poor cash visibility can allow recurring leakage.",
+    "response": "We review budgets, cost drivers, cash forecasts and control routines; agree corrective actions and reporting responsibilities.",
+    "value": "Earlier visibility of cost pressures and a practical basis for owner decisions.",
+    "when": "When cost pressures, purchasing controls, budget variances or cash visibility need a focused review.",
+    "how": "We work alongside the owner and existing team to identify control gaps and agree corrective actions. The assignment provides defined support and does not imply responsibility for running the property.",
+    "deliverables": [
+      "Budget and cost-driver review",
+      "Cash-forecast and variance review",
+      "Purchasing and financial-control priorities",
+      "Corrective actions and reporting responsibilities"
+    ]
+  },
+  {
+    "id": "operational-audits-improvement",
+    "code": "BS03",
+    "headline": "A standard is only useful if it is followed.",
+    "question": "Are our standards being delivered in practice?",
+    "risk": "Unnoticed gaps in routines, staffing, service or accountability can become recurring guest and cost problems.",
+    "response": "We assess agreed operating processes against standards, document gaps and prioritise improvement actions with the existing team.",
+    "value": "A clear diagnostic and action plan without replacing the operator.",
+    "when": "When recurring service or cost problems suggest a gap between documented standards and daily operating practice.",
+    "how": "We agree the processes and standards to review, document gaps and prioritise actions with the existing team. This is an operational diagnostic, not a statutory financial audit or a replacement operating mandate.",
+    "deliverables": [
+      "Agreed process and standards assessment",
+      "Documented operating gaps",
+      "Prioritised improvement actions",
+      "A corrective-action tracker for the team"
+    ]
+  },
+  {
+    "id": "commercial-performance-advisory",
+    "code": "BS04",
+    "headline": "More bookings are not always better business.",
+    "question": "Are we missing demand or paying too much to acquire it?",
+    "risk": "Unchallenged pricing, channel mix or campaign assumptions may reduce net contribution despite healthy occupancy.",
+    "response": "We review demand, rate, channels, distribution cost and sales/marketing performance; recommend testable commercial priorities.",
+    "value": "Independent visibility into commercial opportunities and trade-offs.",
+    "when": "When owners want a targeted review of pricing, channel costs, demand quality or sales and marketing assumptions.",
+    "how": "We review the agreed commercial data alongside the existing team and recommend priorities that can be tested. This is a scoped advisory assignment; implementation authority and ongoing revenue management are agreed separately.",
+    "deliverables": [
+      "Demand and rate review",
+      "Channel mix and distribution-cost analysis",
+      "Sales and marketing performance assessment",
+      "Testable commercial priorities and trade-offs"
+    ]
+  },
+  {
+    "id": "people-standards-systems",
+    "code": "BS05",
+    "headline": "Consistency is designed into the way people work.",
+    "question": "Can the team deliver consistently without constant intervention?",
+    "risk": "Unclear responsibilities, weak training or disconnected tools can create rework and inconsistent guest service.",
+    "response": "We review organisation design, SOPs, training needs and process/system alignment; develop practical tools within the mandate.",
+    "value": "Clearer responsibilities, repeatable routines and more consistent delivery.",
+    "when": "When responsibilities, procedures, training or disconnected systems make consistent delivery difficult.",
+    "how": "We review how the existing team works, agree the tools needed and define who will maintain them. Training and people-related responsibilities are confirmed in the appointment.",
+    "deliverables": [
+      "Organisation and responsibility review",
+      "Standard operating procedure priorities",
+      "Training-needs and planning inputs",
+      "Process and system-alignment tools"
+    ]
+  },
+  {
+    "id": "procurement-business-support",
+    "code": "BS06",
+    "headline": "Purchasing decisions shape both cost and quality.",
+    "question": "Do we have control over what we buy and how we administer it?",
+    "risk": "Poor specification, approvals or supplier visibility can cause waste, stock issues and inconsistent quality.",
+    "response": "We review purchase specifications, approval processes and supplier comparisons; agree administration support and escalation rules.",
+    "value": "Better visibility, clearer controls and more informed buying decisions.",
+    "when": "When buying specifications, approvals, supplier comparisons or administration routines need clearer control.",
+    "how": "We agree the purchasing and administration processes to support, including approval limits and escalation routes. Supplier decisions remain with authorised decision-makers; payroll, tax and compliance work require a separately agreed scope.",
+    "deliverables": [
+      "Purchase-specification review",
+      "Approval and escalation workflows",
+      "Supplier-comparison inputs",
+      "Agreed business-administration support"
+    ]
+  }
+]

@@ -5,6 +5,24 @@
  });
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),tabs=[...root.querySelectorAll('[role=tab]')],panels=[...root.querySelectorAll('[role=tabpanel]')];
  let active=0,request=0,motions=[];
+ const tabMotions=new Map(),phone=matchMedia('(max-width:767px)');
+ function revealCaption(selected){
+  const heights=tabs.map(tab=>tab.getBoundingClientRect().height);
+  tabMotions.forEach(animation=>animation.cancel());tabMotions.clear();
+  const alreadyVisible=selected.classList.contains('is-caption-visible');
+  tabs.forEach(tab=>tab.classList.toggle('is-caption-visible',tab===selected));
+  if(!phone.matches||reduce.matches)return;
+  tabs.forEach((tab,i)=>{
+   const target=tab.getBoundingClientRect().height;
+   if(Math.abs(target-heights[i])<1)return;
+   const motion=tab.animate({height:[heights[i]+'px',target+'px']},{duration:560,easing:'cubic-bezier(.22,.61,.36,1)',fill:'both'});
+   tabMotions.set(tab,motion);
+   motion.finished.then(()=>{if(tabMotions.get(tab)!==motion)return;motion.cancel();tabMotions.delete(tab);}).catch(()=>{});
+  });
+  if(!alreadyVisible)selected.querySelector('.pathway-tab-caption').animate({opacity:[0,1],translate:['0 5px','0 0']},{duration:420,delay:90,easing:'ease-out'});
+ }
+ phone.addEventListener('change',()=>{tabMotions.forEach(motion=>motion.cancel());tabMotions.clear();});
+ reduce.addEventListener('change',()=>{if(reduce.matches){tabMotions.forEach(motion=>motion.cancel());tabMotions.clear();}});
  async function select(index,focus=false){
   if(index===active){if(focus)tabs[index].focus();return;}
   const token=++request;motions.forEach(motion=>motion.cancel());motions=[];
@@ -21,8 +39,31 @@
    if(paragraph)motions.push(paragraph.animate([{opacity:0,translate:'0 8px'},{opacity:1,translate:'0 0'}],{duration:800,easing:'cubic-bezier(.22,.61,.36,1)'}));
   }
  }
- tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>select(i));tab.addEventListener('keydown',event=>{let next;if(event.key==='ArrowRight')next=(i+1)%tabs.length;if(event.key==='ArrowLeft')next=(i-1+tabs.length)%tabs.length;if(event.key==='Home')next=0;if(event.key==='End')next=tabs.length-1;if(next!==undefined){event.preventDefault();select(next,true);}});});
+ tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>{revealCaption(tab);select(i);});tab.addEventListener('keydown',event=>{let next;if(event.key==='ArrowRight')next=(i+1)%tabs.length;if(event.key==='ArrowLeft')next=(i-1+tabs.length)%tabs.length;if(event.key==='Home')next=0;if(event.key==='End')next=tabs.length-1;if(next!==undefined){event.preventDefault();revealCaption(tabs[next]);select(next,true);}});});
  panels.forEach(panel=>{
+  const disclosure=panel.querySelector('.service-steps-disclosure'),selector=panel.querySelector('.service-selector');
+  let stepsMotion,wantsSteps=disclosure?.open||false;
+  disclosure?.addEventListener('toggle',()=>requestAnimationFrame(updateConnector));
+  disclosure?.querySelector('summary').addEventListener('click',event=>{
+   if(!phone.matches)return;
+   event.preventDefault();
+   const start=selector.getBoundingClientRect().height;
+   wantsSteps=!(stepsMotion?wantsSteps:disclosure.open);
+   stepsMotion?.cancel();stepsMotion=undefined;
+   disclosure.open=true;
+   const end=wantsSteps?selector.getBoundingClientRect().height:0;
+   if(reduce.matches){disclosure.open=wantsSteps;selector.style.overflow='';return;}
+   selector.style.overflow='hidden';
+   const motion=selector.animate({height:[start+'px',end+'px'],opacity:wantsSteps?[0,1]:[1,0]},{duration:520,easing:'cubic-bezier(.22,.61,.36,1)',fill:'both'});
+   stepsMotion=motion;
+   motion.finished.then(()=>{
+    if(stepsMotion!==motion)return;
+    disclosure.open=wantsSteps;motion.cancel();stepsMotion=undefined;selector.style.overflow='';updateConnector();
+   }).catch(()=>{});
+  });
+  function resetStepsMotion(){stepsMotion?.cancel();stepsMotion=undefined;selector.style.overflow='';disclosure.open=wantsSteps;}
+  phone.addEventListener('change',resetStepsMotion);
+  reduce.addEventListener('change',()=>{if(reduce.matches)resetStepsMotion();});
   const steps=[...panel.querySelectorAll('[data-service-step]')],cards=steps.map(step=>panel.querySelector('#'+step.getAttribute('aria-controls')));
   const grid=panel.querySelector('.process-services-rows'),clear=panel.querySelector('[data-service-clear]'),status=panel.querySelector('[data-spotlight-status]');
   let chosen=-1;

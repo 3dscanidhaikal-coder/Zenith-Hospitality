@@ -278,4 +278,22 @@
  document.querySelector('#copy-draft')?.addEventListener('click',async()=>{
   const draft=document.querySelector('#draft-text');try{await navigator.clipboard.writeText(draft.value);document.querySelector('#form-status').textContent='Draft copied. Paste it into your email to hello@zenith-hospitality.com.';}catch{draft.focus();draft.select();document.querySelector('#form-status').textContent='Select and copy the draft below, then paste it into your email app.';}
  });
+ document.querySelectorAll('.service-related-cards .service-hover-image').forEach(image=>{
+  image.decode().then(()=>image.closest('.process-service').classList.add('hover-image-ready')).catch(()=>{});
+ });
+ document.querySelectorAll('.service-related-carousel').forEach(carousel=>{
+  const cards=[...carousel.querySelectorAll('.service-scene')],mobile=matchMedia('(max-width:767px)'),count=carousel.querySelector('.service-related-count');
+  let current=0,startX;
+  function show(index){
+   current=(index+cards.length)%cards.length;
+   cards.forEach((card,i)=>{card.hidden=mobile.matches&&i!==current;});
+   count.textContent=mobile.matches?`${current+1} / ${cards.length}`:'';
+  }
+  carousel.querySelector('[data-related-prev]').addEventListener('click',()=>show(current-1));
+  carousel.querySelector('[data-related-next]').addEventListener('click',()=>show(current+1));
+  carousel.addEventListener('keydown',event=>{if(!mobile.matches||!['ArrowLeft','ArrowRight'].includes(event.key))return;event.preventDefault();show(current+(event.key==='ArrowRight'?1:-1));});
+  carousel.addEventListener('touchstart',event=>{startX=event.touches[0].clientX;},{passive:true});
+  carousel.addEventListener('touchend',event=>{if(!mobile.matches||startX===undefined)return;const distance=event.changedTouches[0].clientX-startX;if(Math.abs(distance)>60)show(current+(distance<0?1:-1));startX=undefined;},{passive:true});
+  mobile.addEventListener('change',()=>show(current));show(0);
+ });
 })();
